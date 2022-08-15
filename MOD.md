@@ -18,6 +18,8 @@ _Blocks and Stuff (basmod) ist eine Minecraft-Forge Mod für die Versionen 1.16,
 - Fire Emblem Fates
 - Fire Emblem Heroes
 
+**_Items, Blöcke und Entitys_**
+
 -> Animierte Itemmodels und Entitysmodels
 
 -> 3D Armor
