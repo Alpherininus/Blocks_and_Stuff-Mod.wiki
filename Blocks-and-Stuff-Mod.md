@@ -1,4 +1,4 @@
-# **+ Über:**
+# **+ INFORMATION:**
 _Blocks and Stuff (basmod) ist eine Minecraft-Forge Mod für die Versionen 1.16, 1.18, 1.19_
 
 ***
