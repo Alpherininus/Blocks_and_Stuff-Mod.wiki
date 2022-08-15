@@ -24,7 +24,7 @@ _Blocks and Stuff (basmod) ist eine Minecraft-Forge Mod für die Versionen 1.16,
 
 -> 3D Armor
 
--> Configurierbare Items
+-> Configurierbare Waffen
 ***
 
 **_Beziehungen:_**
