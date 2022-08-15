@@ -12,11 +12,14 @@ Alpherininus aka. STEVEN (Kürzel: S.P.W.)
 
 **_Referenzen und Inspiration:_**
 
-Der Mod enthält verschiedene Inspirierte Items und Features aus dem Fire Emblem Franchise.
+-> Der Mod enthält verschiedene Inspirierte Items und Features aus dem Fire Emblem Franchise.
 
 - Fire Emblem Three Houses
 - Fire Emblem Fates
 - Fire Emblem Heroes
+
+Animierte Itemmodels und Entitysmodels
+3D Armor
 
 ***
 
