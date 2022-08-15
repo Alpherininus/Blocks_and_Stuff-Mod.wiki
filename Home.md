@@ -11,7 +11,7 @@ _Blocks and Stuff (basmod) ist eine Minecraft-Forge Mod für die Versionen 1.16,
 
 > Beziehungen: CuriosAPI, GekoLIB3
 
-+ SONSTIGES:
++ SONSTIGE:
 
 
 
