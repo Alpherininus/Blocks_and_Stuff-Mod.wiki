@@ -14,7 +14,7 @@ Alpherininus aka. STEVEN (Kürzel: S.P.W.)
 **+ INHALT:**
 
 _Referenzen:_
-Der Mod enthält verschiedene Fire Emblem Items.
+Der Mod enthält verschiedene Inspirierte Items aus dem Fire Emblem Franchise.
 
 _Beziehungen:_
 `CuriosAPI`, `GekoLIB3`
