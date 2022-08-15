@@ -6,5 +6,5 @@ Referenzen und Inspiration:
 
 ![fireemblem_referenzen_basmod](https://user-images.githubusercontent.com/68104742/184717364-1834cfa4-eb44-4ef6-8e8f-64be7fe66a0d.png)
 
-Features:
+Funktionen und Features:
 
