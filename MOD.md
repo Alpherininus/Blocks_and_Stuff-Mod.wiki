@@ -4,7 +4,7 @@ _Blocks and Stuff (basmod) ist eine Minecraft-Forge Mod für die Versionen 1.16,
 ***
 # **+ ERSTELLER:**
 
-Alpherininus aka. STEVEN (Kürzel: S.P.W.)
+-> Alpherininus aka. STEVEN (Kürzel: S.P.W.)
 
 ***
 
@@ -18,9 +18,11 @@ Alpherininus aka. STEVEN (Kürzel: S.P.W.)
 - Fire Emblem Fates
 - Fire Emblem Heroes
 
-Animierte Itemmodels und Entitysmodels
-3D Armor
+-> Animierte Itemmodels und Entitysmodels
 
+-> 3D Armor
+
+-> Configurierbare Items
 ***
 
 **_Beziehungen:_**
