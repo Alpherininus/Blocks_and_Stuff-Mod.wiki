@@ -1,1 +1,15 @@
-Name: Steven (S.P.W)
+# **INFOMARTION UND SOZIALMEDIA**
+
+NAME: Steven (S.P.W)
+
+***
+
+INSTAGRAM:
+
+***
+
+DISCORD:
+
+***
+
+YOUTUBE:
