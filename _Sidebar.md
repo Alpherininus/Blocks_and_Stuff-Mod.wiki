@@ -1,1 +1,1 @@
-![icon](https://user-images.githubusercontent.com/68104742/184714261-8c87ab84-1e13-4b70-9f24-f6de9a226f62.png) BASMOD
+![icon](https://user-images.githubusercontent.com/68104742/184714522-d45f18a9-b3c2-4f62-bdc4-26f5ca664c15.png) BASMOD
