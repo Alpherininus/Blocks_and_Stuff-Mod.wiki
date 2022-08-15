@@ -1,18 +1,24 @@
 **Willkommen im Blocks_and_Stuff-Mod-Wiki!**
 
-
 _Blocks and Stuff (basmod) ist eine Minecraft-Forge Mod für die Versionen 1.16, 1.18, 1.19_
 
+***
+**+ Ersteller:**
 
-+ Ersteller:
 Alpherininus aka. STEVEN (Kürzel: S.P.W.)
 
+***
+**+ INHALT:**
 
-+ INHALT:
-Referenzen: Der Mod enthält verschiedene Fire Emblem Items.
-Beziehungen: CuriosAPI, GekoLIB3
+_Referenzen:_
+Der Mod enthält verschiedene Fire Emblem Items.
 
-+ SONSTIGE:
+_Beziehungen:_
+`CuriosAPI`, `GekoLIB3`
+
+
+***
+**+ SONSTIGE:**
 
 
 
